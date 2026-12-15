@@ -6,7 +6,7 @@ A person draws boxes on a picture and writes in them. The LLM reads that as JSON
 
 ![Two beaches side by side. A green box on the first says: Take, keep this sky. A red box on the second says: Redo, make the fire bigger. Below it the painter answers: painted again, twice the size.](antiviewer.png)
 
-**[Download for Windows](https://github.com/antisoftworks/antiviewer/releases/download/v1.0.0/antiviewer-1.0.0-windows-x86_64.zip)** (1.1 MB, free) · [antisoftworks.com/antiviewer](https://antisoftworks.com/antiviewer)
+**[Windows setup](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-windows-x86_64-setup.exe)** · **[macOS](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-macos.dmg)** · **[Linux and the rest](#get-it)** · [antisoftworks.com/antiviewer](https://antisoftworks.com/antiviewer)
 
 ## Why
 
@@ -47,7 +47,7 @@ The first LLM marks a box for redo and says what is wrong. The second waits for 
 | Shift+Enter | Accept the whole picture |
 | Ctrl+Enter | Reject the whole picture |
 | Mouse wheel | Zoom in or out at the pointer |
-| Middle button held and moved | Pan the picture |
+| Middle button held and moved, or Alt and left-drag | Pan the picture |
 | Delete | Remove what is under the pointer |
 
 The LLM reads the boxes and words with `av read PICTURE`, or waits for them with `av wait PICTURE`. The JSON also says what the boxes mean and how to act on them.
@@ -75,9 +75,29 @@ Opens PNG, JPEG, WebP, GIF (the first picture), BMP and TIFF. A picture opens in
 
 ## Get it
 
-On Windows 10 and 11 (64-bit), unpack the zip in a folder and put that folder on the PATH. `antiviewer.exe` is the window and `av.exe` is the command line; keep both in the same folder. The Windows programs are not code-signed, so Windows may warn at the first start.
+`antiviewer` is the window and `av` is the command line.
 
-macOS and Linux are being made.
+**Windows 10 and 11 (64-bit)**
+
+- [Setup](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-windows-x86_64-setup.exe): installs for you only, with no administrator. It removes the old version first and keeps your notes. Remove it in Settings > Apps.
+- [Zip](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-windows-x86_64.zip): only the programs. Unpack it in a folder and put that folder on the PATH.
+
+The Windows programs are not code-signed, so Windows may warn about the setup. The zip is there if you would rather not run one.
+
+**macOS 12 and newer (Apple silicon and Intel)**
+
+- [Disk image](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-macos.dmg), signed and notarised by Apple: drag AntiViewer onto Applications. For `av` in the terminal, once:
+
+```
+sudo mkdir -p /usr/local/bin
+sudo ln -sf /Applications/AntiViewer.app/Contents/MacOS/av /usr/local/bin/av
+```
+
+**Linux (64-bit, glibc 2.34 or newer, OpenGL 3.3)**
+
+- [.deb](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer_1.1.0_amd64.deb) for Debian 12, Ubuntu 22.04 and newer
+- [Arch package](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-1-x86_64.pkg.tar.zst) for Arch and its relatives
+- [tar.gz](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-linux-x86_64.tar.gz) for the others: copy `antiviewer` and `av` to a folder on the PATH
 
 ## Licence and privacy
 
