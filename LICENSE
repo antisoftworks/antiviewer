@@ -1,0 +1,14 @@
+AntiViewer
+
+Copyright (c) 2026 Anti Softworks (https://antisoftworks.com/). All rights reserved.
+
+The programs antiviewer and av, in the unmodified form published by Anti Softworks, may be used free of charge for any
+purpose, including commercial use, and may be copied and passed on unmodified together with this text. They may not be
+sold, modified or distributed in any other form. Their source code is not published.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL ANTI SOFTWORKS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Third-party components keep their own licences: parts of the Odin core library (https://odin-lang.org/, zlib licence,
+copyright 2016-2026 Ginger Bill) are linked into the programs.
