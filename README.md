@@ -6,7 +6,7 @@ A person draws boxes on a picture and writes in them. The LLM reads that as JSON
 
 ![Two beaches side by side. A green box on the first says: Take, keep this sky. A red box on the second says: Redo, make the fire bigger. Below it the painter answers: painted again, twice the size.](antiviewer.png)
 
-**[Windows setup](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-windows-x86_64-setup.exe)** · **[macOS](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-macos.dmg)** · **[Linux and the rest](#get-it)** · [antisoftworks.com/antiviewer](https://antisoftworks.com/antiviewer)
+**[Windows setup](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer-1.2.0-windows-x86_64-setup.exe)** · **[macOS](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer-1.2.0-macos.dmg)** · **[Linux and the rest](#get-it)** · [antisoftworks.com/antiviewer](https://antisoftworks.com/antiviewer)
 
 ## Why
 
@@ -79,14 +79,14 @@ Opens PNG, JPEG, WebP, GIF (the first picture), BMP and TIFF. A picture opens in
 
 **Windows 10 and 11 (64-bit)**
 
-- [Setup](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-windows-x86_64-setup.exe): installs for you only, with no administrator. It removes the old version first and keeps your notes. Remove it in Settings > Apps.
-- [Zip](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-windows-x86_64.zip): only the programs. Unpack it in a folder and put that folder on the PATH.
+- [Setup](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer-1.2.0-windows-x86_64-setup.exe): installs for you only, with no administrator. It removes the old version first and keeps your notes. Remove it in Settings > Apps.
+- [Zip](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer-1.2.0-windows-x86_64.zip): only the programs. Unpack it in a folder and put that folder on the PATH.
 
 The Windows programs are not code-signed, so Windows may warn about the setup. The zip is there if you would rather not run one.
 
 **macOS 12 and newer (Apple silicon and Intel)**
 
-- [Disk image](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-macos.dmg), signed and notarised by Apple: drag AntiViewer onto Applications. For `av` in the terminal, once:
+- [Disk image](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer-1.2.0-macos.dmg), signed and notarised by Apple: drag AntiViewer onto Applications. For `av` in the terminal, once:
 
 ```
 sudo mkdir -p /usr/local/bin
@@ -95,10 +95,12 @@ sudo ln -sf /Applications/AntiViewer.app/Contents/MacOS/av /usr/local/bin/av
 
 **Linux (64-bit, glibc 2.34 or newer, OpenGL 3.3)**
 
-- [.deb](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer_1.1.0_amd64.deb) for Debian 12, Ubuntu 22.04 and newer
-- [Arch package](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-1-x86_64.pkg.tar.zst) for Arch and its relatives
-- [tar.gz](https://github.com/antisoftworks/antiviewer/releases/download/v1.1.0/antiviewer-1.1.0-linux-x86_64.tar.gz) for the others: copy `antiviewer` and `av` to a folder on the PATH
+- [.deb](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer_1.2.0_amd64.deb) for Debian 12, Ubuntu 22.04 and newer
+- [Arch package](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer-1.2.0-1-x86_64.pkg.tar.zst) for Arch and its relatives
+- [tar.gz](https://github.com/antisoftworks/antiviewer/releases/download/v1.2.0/antiviewer-1.2.0-linux-x86_64.tar.gz) for the others: copy `antiviewer` and `av` to a folder on the PATH
 
 ## Licence and privacy
 
-AntiViewer is free to use, including commercially. Its source code is not published. It has no account, no telemetry and no ads, and it makes no network connections.
+AntiViewer is free to use, including commercially. Its source code is not published. It has no account, no ads and no usage statistics.
+
+If AntiViewer crashes, its next start reports the crash to Anti Softworks by itself, so that we can fix it. The report holds AntiViewer's version, the version of the system, the error and where in the program it happened. It never holds a picture, a picture's name or folder, or a box or a word you drew or wrote. This is part of AntiViewer and can't be turned off. AntiViewer uses the network for nothing else.
