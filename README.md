@@ -43,9 +43,11 @@ The first LLM marks a box for redo and says what is wrong. The second waits for 
 | Left-drag | A green box: take this part |
 | Right-drag | A red box: redo this part |
 | Shift and left click | Write a message, in a box or at a point |
+| Ctrl+Shift and left drag (Cmd+Shift on a Mac) | A yellow box, "? Question": a question about that part, and no verdict |
 | Enter | Send it all |
 | Shift+Enter | Accept the whole picture |
 | Ctrl+Enter | Reject the whole picture |
+| Ctrl+Shift+Enter | A question about the whole picture, sent at once |
 | Mouse wheel | Zoom in or out at the pointer |
 | Middle button held and moved, or Alt and left-drag | Pan the picture |
 | Delete | Remove what is under the pointer |
